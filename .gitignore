@@ -1,0 +1,17 @@
+# Secrets & local environment
+.env
+backend/.env
+
+# Local runtime data & caches
+backend/data/
+*.log
+
+# Dependencies & build caches
+node_modules/
+dist/
+build/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,14 @@
+{
+  "name": "swaramitra-emergency-backend",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js emergency SMS, outbound voice calling, GPS location, and contact management backend for SwaraMitra.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/api.test.js"
+  },
+  "license": "MIT"
+}

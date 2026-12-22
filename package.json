@@ -1,0 +1,15 @@
+{
+  "name": "swaramitra",
+  "version": "1.0.0",
+  "description": "SwaraMitra — Offline-first multilingual assistive communication, emergency SMS/voice/GPS, and Emotion Watch application.",
+  "private": true,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start:frontend": "node scripts/serve-frontend.js",
+    "start:backend": "node backend/server.js",
+    "test": "node backend/tests/api.test.js"
+  },
+  "license": "MIT"
+}
