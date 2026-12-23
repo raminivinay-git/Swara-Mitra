@@ -40,6 +40,68 @@ SwaraMitra/
 - **Node.js 18 or higher** (zero external npm packages are required — no `npm install` needed).
 - **Visual Studio Code** (recommended).
 
+# 🗣️ SwaraMitra
+
+### A Voice for Everyone. A Friend for Every Voice.
+
+## 🚀 Project Demo
+https://raminivinay-git.github.io/swara_mitra/
+
+## 🐙 GitHub Repository
+https://github.com/raminivinay-git/swara_mitra
+
+## 📌 About the Project
+
+SwaraMitra is an accessibility-focused project designed to break communication barriers and make digital interactions easier, more inclusive, and accessible for everyone.
+
+Our goal is to use voice-guided technology and multilingual support to create a simple and user-friendly communication experience.
+
+## 🎯 Problem Statement
+
+People often face communication barriers due to language differences, difficulties with digital interfaces, and limited accessibility.
+
+These challenges can make accessing information and communicating independently difficult.
+
+## 💡 Our Solution
+
+SwaraMitra aims to provide an easy-to-use platform that supports voice-guided interactions and multilingual communication, helping users interact with technology more comfortably.
+
+## ✨ Key Features
+
+- 🗣️ Voice-guided interaction
+- 🌐 Multilingual support
+- 🎨 Simple and user-friendly interface
+- ♿ Accessibility-focused design
+- 📱 Easy navigation
+- 📡 Offline readiness
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Git & GitHub
+- GitHub Pages
+
+## ⚙️ How to Run Locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/raminivinay-git/swara_mitra.git
+   ```
+
+2. Open the project folder in VS Code.
+3. Open `index.html` in your browser or use Live Server.
+
+## 🌍 Our Vision
+
+To make communication simpler, technology more accessible, and create an inclusive digital world where everyone has a voice.
+
+---
+
+**SwaraMitra – A Voice for Everyone. ❤️**
+
 ## Running Locally in VS Code (Windows / macOS / Linux)
 
 1. Extract `SwaraMitra.zip` and open the `SwaraMitra` folder in **Visual Studio Code**.
